@@ -8,24 +8,24 @@
 {
   awl = {
     pname = "awl";
-    version = "v0.20.0";
+    version = "v0.21.0";
     src = fetchFromGitHub {
       owner = "anywherelan";
       repo = "awl";
-      rev = "v0.20.0";
+      rev = "v0.21.0";
       fetchSubmodules = false;
-      sha256 = "sha256-JXquMHslDASnQArOaut2ZMImR5jVKTxl+QpMM8P//nM=";
+      sha256 = "sha256-G2Tye5EAt3EAM77x7sZXDtErUNiNaQLqIOmo6x674V4=";
     };
   };
   awl-flutter = {
     pname = "awl-flutter";
-    version = "v0.20.0";
+    version = "v0.21.0";
     src = fetchFromGitHub {
       owner = "anywherelan";
       repo = "awl-flutter";
-      rev = "v0.20.0";
+      rev = "v0.21.0";
       fetchSubmodules = false;
-      sha256 = "sha256-KZE89DHDRRtIaRwCEE2iveHDwl91AcY6woiyQieJ1uQ=";
+      sha256 = "sha256-caFMhhi/lDD5skFyrtM+WpTLNtbUafcvsXB682AKtWQ=";
     };
   };
   discovery-rs = {
@@ -47,16 +47,16 @@
   };
   gitpane = {
     pname = "gitpane";
-    version = "v0.18.13";
+    version = "v0.23.0";
     src = fetchFromGitHub {
       owner = "affromero";
       repo = "gitpane";
-      rev = "v0.18.13";
+      rev = "v0.23.0";
       fetchSubmodules = false;
-      sha256 = "sha256-sYtzjmNy6MQhFCz40Ngf89vWdmjGiWh09yLqeUNVNPw=";
+      sha256 = "sha256-h3CSa7dxLr7fb2XvDhTCshwGZdRl9au07B9jIrSTK/o=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-sYtzjmNy6MQhFCz40Ngf89vWdmjGiWh09yLqeUNVNPw=/Cargo.lock";
+      lockFile = ./. + "/sha256-h3CSa7dxLr7fb2XvDhTCshwGZdRl9au07B9jIrSTK_o=/Cargo.lock";
       outputHashes = {
         
       };
@@ -72,27 +72,27 @@
   };
   matui = {
     pname = "matui";
-    version = "v1.0.2";
+    version = "v2.1.0";
     src = fetchFromGitHub {
       owner = "pkulak";
       repo = "matui";
-      rev = "v1.0.2";
+      rev = "v2.1.0";
       fetchSubmodules = false;
-      sha256 = "sha256-oANNLcnmx4PIaE5mkTvNRZFsxxeGW8XVOXWHd7hLtj4=";
+      sha256 = "sha256-zLFdiK/5IjHUsg5Ig4E+Fk6NpJwPN2UZRbiG9uzsHM8=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-oANNLcnmx4PIaE5mkTvNRZFsxxeGW8XVOXWHd7hLtj4=/Cargo.lock";
+      lockFile = ./. + "/sha256-zLFdiK_5IjHUsg5Ig4E+Fk6NpJwPN2UZRbiG9uzsHM8=/Cargo.lock";
       outputHashes = {
-        
+        "ratatui-0.30.2" = "sha256-M4y0gZNoHn7H6eplByUWdvAFS/+8IAF2BSGUQzmTlq4=";
       };
     };
   };
   omniwm = {
     pname = "omniwm";
-    version = "v0.8.0";
+    version = "v0.9.5";
     src = fetchurl {
-      url = "https://github.com/BarutSRB/OmniWM/releases/download/v0.8.0/OmniWM-v0.8.0.zip";
-      sha256 = "sha256-b3+z4hHeOoPncrExgAaAyz0g1MY4gRofAhIP0iXwPMc=";
+      url = "https://github.com/BarutSRB/OmniWM/releases/download/v0.9.5/OmniWM-v0.9.5.zip";
+      sha256 = "sha256-f7HbyJ6BhFk+6u7UY2YZU7uaQ2Gq/Kvq+9B3i5IZJC4=";
     };
   };
   paperwm-spoon = {
