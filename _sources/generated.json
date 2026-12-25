@@ -13,12 +13,12 @@
             "name": null,
             "owner": "anywherelan",
             "repo": "awl",
-            "rev": "v0.20.0",
-            "sha256": "sha256-JXquMHslDASnQArOaut2ZMImR5jVKTxl+QpMM8P//nM=",
+            "rev": "v0.21.0",
+            "sha256": "sha256-G2Tye5EAt3EAM77x7sZXDtErUNiNaQLqIOmo6x674V4=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.20.0"
+        "version": "v0.21.0"
     },
     "awl-flutter": {
         "cargoLock": null,
@@ -34,12 +34,12 @@
             "name": null,
             "owner": "anywherelan",
             "repo": "awl-flutter",
-            "rev": "v0.20.0",
-            "sha256": "sha256-KZE89DHDRRtIaRwCEE2iveHDwl91AcY6woiyQieJ1uQ=",
+            "rev": "v0.21.0",
+            "sha256": "sha256-caFMhhi/lDD5skFyrtM+WpTLNtbUafcvsXB682AKtWQ=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.20.0"
+        "version": "v0.21.0"
     },
     "discovery-rs": {
         "cargoLock": {
@@ -70,7 +70,7 @@
     "gitpane": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-sYtzjmNy6MQhFCz40Ngf89vWdmjGiWh09yLqeUNVNPw=/Cargo.lock",
+                "sha256-g0jVcVrqap2ktfoFFncLgY3fShWMSpDzkhx8m5cDZW0=/Cargo.lock",
                 {}
             ]
         },
@@ -86,12 +86,12 @@
             "name": null,
             "owner": "affromero",
             "repo": "gitpane",
-            "rev": "v0.18.13",
-            "sha256": "sha256-sYtzjmNy6MQhFCz40Ngf89vWdmjGiWh09yLqeUNVNPw=",
+            "rev": "v0.24.0",
+            "sha256": "sha256-g0jVcVrqap2ktfoFFncLgY3fShWMSpDzkhx8m5cDZW0=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.18.13"
+        "version": "v0.24.0"
     },
     "hammerspoon": {
         "cargoLock": null,
@@ -111,8 +111,10 @@
     "matui": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-oANNLcnmx4PIaE5mkTvNRZFsxxeGW8XVOXWHd7hLtj4=/Cargo.lock",
-                {}
+                "sha256-zLFdiK_5IjHUsg5Ig4E+Fk6NpJwPN2UZRbiG9uzsHM8=/Cargo.lock",
+                {
+                    "ratatui-0.30.2": "sha256-M4y0gZNoHn7H6eplByUWdvAFS/+8IAF2BSGUQzmTlq4="
+                }
             ]
         },
         "date": null,
@@ -127,12 +129,12 @@
             "name": null,
             "owner": "pkulak",
             "repo": "matui",
-            "rev": "v1.0.2",
-            "sha256": "sha256-oANNLcnmx4PIaE5mkTvNRZFsxxeGW8XVOXWHd7hLtj4=",
+            "rev": "v2.1.0",
+            "sha256": "sha256-zLFdiK/5IjHUsg5Ig4E+Fk6NpJwPN2UZRbiG9uzsHM8=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v1.0.2"
+        "version": "v2.1.0"
     },
     "omniwm": {
         "cargoLock": null,
@@ -143,11 +145,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-b3+z4hHeOoPncrExgAaAyz0g1MY4gRofAhIP0iXwPMc=",
+            "sha256": "sha256-EzzOEka6YlP/NpgUCiP9Hvt9tIA2FyQTb8kyjh3eeAg=",
             "type": "url",
-            "url": "https://github.com/BarutSRB/OmniWM/releases/download/v0.8.0/OmniWM-v0.8.0.zip"
+            "url": "https://github.com/BarutSRB/OmniWM/releases/download/v0.9.7/OmniWM-v0.9.7.zip"
         },
-        "version": "v0.8.0"
+        "version": "v0.9.7"
     },
     "paperwm-spoon": {
         "cargoLock": null,
